@@ -72,6 +72,8 @@ The terminal carries these labels:
 | `herdr.space` | `FM_HC_SPACE`, default `fm-<hometag>` | Groups a home's tasks in one Herdr.app space. |
 | `herdr.tab` | `<hometag>-fm-<id>` | One Herdr.app tab per task. |
 
+The name Herdr.app shows for a worker is the terminal title, not the tab label; a Claude worker launches with `--name <id>`, so its title names the task.
+
 ```text
 backend=hc
 backend_detect=app-terminal
